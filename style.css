@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: 'Kanit', sans-serif;
+}
+
+body {
+    background-color: #404A65;
+    color: #ECEDF0;
+    text-align: center;
+}
+
+h1 {
+    font-weight: 600;
+    font-size: 4rem;
+    text-shadow: 2px 2px 0px #35383f;
+    -webkit-text-stroke-width: 5px;
+    -webkit-text-stroke-color: #35383f;
+}
+
+h2 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+p {
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+img {
+    display: block;
+    margin: auto;
+}
+
+.imgs {
+    margin-top: 4rem;
+    perspective: 1000px;
+}
+
+.imgs > img:last-child {
+    margin-top: 2rem;
+}
+
+.coin {
+    transform-style: preserve-3d;
+    position: relative;
+    transition: transform 0.6s;
+    height: 170px;
+}
+
+#coin.anim-quick {
+    animation: anim 0.4s infinite;
+}
+
+#coin.anim-normal {
+    animation: anim 1s infinite;
+}
+
+#coin.face-heads {
+    transform: rotateY(0deg);
+}
+
+#coin.face-tails {
+    transform: rotateY(180deg);
+}
+
+@keyframes anim {
+    0% {
+        transform: rotateY(0deg);
+    }
+    50% {
+        transform: rotateY(180deg);
+    }
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+.head,
+.tail {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+}
+
+.head {
+    transform: translateZ(20px);
+}
+
+.tail {
+    transform: rotateY(180deg)
+                translateZ(20px);
+}
+
+#btn {
+    display: block;
+    box-shadow: 0px 4px 0px 0px #23649b;
+    background-color: #1F6FB0;
+    padding: 1rem 2.5rem;
+    color: #ECEDF0;
+    font-weight: 600;
+    font-size: 1.25rem;
+    border: none;
+    border-radius: 0.5rem;
+    margin: auto;
+    margin-top: 4rem;
+    cursor: pointer;
+}
+
+#btn:active {
+    transform: translate(5px, 5px);
+}
+
+.author-info {
+    margin-top: 4rem;
+    padding-bottom: 1rem;
+}
